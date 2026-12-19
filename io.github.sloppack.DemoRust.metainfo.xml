@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="web-application">
+  <id>io.github.sloppack.DemoRust</id>
+  <name>Demo · Paper Sun</name>
+  <metadata_license>CC0-1.0</metadata_license>
+  <developer id="io.github.sloppack"><name>sloppack</name></developer>
+  <summary>Rust · A sunburst of folded paper</summary>
+  <summary xml:lang="de">Rust · Sonnenstrahlen aus gefaltetem Papier</summary>
+  <summary xml:lang="es">Rust · Rayos de sol de papel plegado</summary>
+  <summary xml:lang="fr">Rust · Un soleil en papier plié</summary>
+  <description>
+    <p>Explore this Rust demo in your browser. Adjust the slider to change the composition, then save your own SVG print.</p>
+    <p xml:lang="de">Öffne diese Demo mit Rust im Browser. Verändere die Komposition mit dem Schieberegler und speichere dein Bild als SVG.</p>
+    <p xml:lang="es">Abre esta demo de Rust en tu navegador. Modifica la composición con el control deslizante y guarda tu obra en SVG.</p>
+    <p xml:lang="fr">Ouvrez cette démo Rust dans votre navigateur. Modifiez la composition avec le curseur et enregistrez votre création au format SVG.</p>
+  </description>
+  <launchable type="url">https://sloppack.github.io/sloppack-example-rust/</launchable>
+  <screenshots>
+    <screenshot type="default">
+      <caption>Paper Sun · Rust</caption>
+      <image type="source">https://raw.githubusercontent.com/sloppack/sloppack-example-rust/67c4c38a926fcdd292e0b5c89e90b2ecc3155c93/preview.png</image>
+    </screenshot>
+  </screenshots>
+</component>

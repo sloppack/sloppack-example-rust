@@ -1,4 +1,4 @@
-# Paper Sun
+# Demo · Paper Sun
 
 A sunburst of folded paper. A small interactive rust example in the [sloppack](https://sloppack.github.io/) art series.
 
