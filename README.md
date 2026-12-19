@@ -1,5 +1,7 @@
 # Demo · Paper Sun
 
+[![Download on sloppack](https://sloppack.github.io/badge.svg)](https://sloppack.github.io/apps/sloppack/sloppack-example-rust/)
+
 A sunburst of folded paper. A small interactive rust example in the [sloppack](https://sloppack.github.io/) art series.
 
 [Open the artwork](https://sloppack.github.io/sloppack-example-rust/) · Move **Fold** and save a standalone SVG print.
