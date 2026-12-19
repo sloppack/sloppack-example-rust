@@ -1,0 +1,30 @@
+# The built page (dist/, from the Pages build) in a small GTK and WebKit window.
+# flatpak-builder --user --install-deps-from=flathub --force-clean --install build-dir packaging/io.github.sloppack.DemoRust.yml
+app-id: io.github.sloppack.DemoRust
+runtime: org.gnome.Platform
+runtime-version: '50'
+sdk: org.gnome.Sdk
+command: io.github.sloppack.DemoRust
+finish-args:
+  # Its own window; no network, no files (saving goes through the file chooser portal).
+  - --socket=wayland
+  - --socket=fallback-x11
+  - --share=ipc
+  - --device=dri
+modules:
+  - name: demo
+    buildsystem: simple
+    build-commands:
+      - install -Dm755 sloppack-demo.py /app/lib/sloppack-demo.py
+      - install -Dm755 io.github.sloppack.DemoRust.sh /app/bin/io.github.sloppack.DemoRust
+      - install -Dm644 io.github.sloppack.DemoRust.desktop /app/share/applications/io.github.sloppack.DemoRust.desktop
+      - install -Dm644 io.github.sloppack.DemoRust.svg /app/share/icons/hicolor/scalable/apps/io.github.sloppack.DemoRust.svg
+      - install -Dm644 io.github.sloppack.DemoRust.metainfo.xml /app/share/metainfo/io.github.sloppack.DemoRust.metainfo.xml
+      - mkdir -p /app/share/sloppack-demo && cp -r www/. /app/share/sloppack-demo/
+    sources:
+      - {type: dir, path: ../dist, dest: www}
+      - {type: file, path: sloppack-demo.py}
+      - {type: file, path: io.github.sloppack.DemoRust.sh}
+      - {type: file, path: io.github.sloppack.DemoRust.desktop}
+      - {type: file, path: ../io.github.sloppack.DemoRust.svg}
+      - {type: file, path: ../io.github.sloppack.DemoRust.metainfo.xml}

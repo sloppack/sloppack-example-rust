@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Paper Sun
+Comment=Interactive Rust art demo from sloppack
+Exec=io.github.sloppack.DemoRust
+Icon=io.github.sloppack.DemoRust
+Categories=Graphics;
+Terminal=false
